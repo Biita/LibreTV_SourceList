@@ -1,0 +1,40 @@
+{
+  "sources": [
+    {
+      "name": "量子|点播",
+      "url": "https://cj.lziapi.com/api.php/provide/vod/",
+      "adult": false
+    },
+    {
+      "name": "非凡|点播",
+      "url": "http://cj.ffzyapi.com/api.php/provide/vod/",
+      "adult": false
+    },
+    {
+      "name": "暴风|点播",
+      "url": "https://bfzyapi.com/api.php/provide/vod/",
+      "adult": false
+    },
+    {
+      "name": "索尼|点播",
+      "url": "https://suoniapi.com/api.php/provide/vod/",
+      "adult": false
+    },
+    {
+      "name": "卧龙|点播",
+      "url": "https://collect.wolongzyw.com/api.php/provide/vod/",
+      "adult": false
+    },
+    {
+      "name": "黑木耳|点播",
+      "url": "https://www.heimuer.tv/api.php/provide/vod",
+      "adult": false
+    },
+    {
+      "name": "ikun|点播",
+      "url": "https://ikunzyapi.com/api.php/provide/vod/",
+      "adult": false
+    }
+  ],
+  "liveSources": []
+}
